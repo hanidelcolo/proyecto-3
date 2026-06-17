@@ -21,8 +21,8 @@ function App() {
   return (
     <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif' }}>
       {/* 1. Formulario */}
-      <h2>1. Formulario</h2>
-      <h1>Insertar promedios App.</h1>
+      <h2>Formulario</h2>
+      <h1>Insertar promedio </h1>
 
       <div style={{ margin: '20px 0' }}>
         <label style={{ fontSize: '18px', marginRight: '10px' }}>Promedio:</label>
@@ -40,7 +40,7 @@ function App() {
 
       <hr />
 
-      {/* 2. Mostrar promedio (Pasamos los datos al segundo componente) */}
+      {/* 2. Mostrar promedio */}
       <Respuesta promedio={promedio} mensaje={mensaje} color={color} />
     </div>
   )
