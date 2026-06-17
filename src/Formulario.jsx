@@ -12,10 +12,10 @@ function App() {
   if (promedio !== "") {
     const nota = parseFloat(promedio)
     if (nota >= 4.0) {
-      mensaje = "Esta aprovado" 
+      mensaje = "Esta aprovado :D Bien!" 
       color = "green"
     } else {
-      mensaje = "Esta reprobado" 
+      mensaje = "Esta reprobado :c, estudia mas!" 
       color = "red"
     }
   }
