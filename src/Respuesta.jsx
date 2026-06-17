@@ -1,5 +1,3 @@
-import React from 'react'
-
 function Respuesta({ promedio, mensaje, color }) {
   return (
     <div style={{ marginTop: '20px' }}>
